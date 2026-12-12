@@ -1,0 +1,25 @@
+# dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# next.js build
+.next/
+out/
+build/
+dist/
+
+# local SQLite data
+data/
+
+# local secrets / model config (keep the .example template)
+config/models.local.json
+
+# brainstorm scratch
+.superpowers/
+
+# misc
+.DS_Store
+*.log
+.env*
+!.env.example
